@@ -1,7 +1,6 @@
 # Hi there, I'm Noah 👋
 
 🎓 Computer Science student  
-💻 Passionate about low-level systems & next-gen computing  
 📍 Gießen, Germany
 
 ---
